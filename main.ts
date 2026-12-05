@@ -1,11 +1,11 @@
 import { writeFileSync, mkdirSync } from 'fs';
 
 // Task 3: Fridge Raid Breakfast Recipe
-// FIXED: Cheese-on-pan logic for crispy crust, lid/plate option for students
+// Optimized with sensory details (Claude Opus 5.5 feedback)
 
 mkdirSync('output', { recursive: true });
 
-const recipe = `Crispy-Cheese Spinach Egg Toast (~38g protein | 9 min | 1 pan)
+const recipe = `Golden-Crust Spinach Cheese Eggs (~38g protein | 9 min | 1 pan)
 
 Ingredients (1 serving):
 - 3 large eggs (~18g)
@@ -19,9 +19,9 @@ Steps:
 1. Toast bread in dry pan over medium heat (2 min); plate it.
 2. Mix yogurt with half the garlic powder and a pinch of salt; spread thick on toast.
 3. Melt butter in same pan; cook frozen spinach 2 min until dry.
-4. Spread spinach, scatter cheddar onto the hot pan, crack 3 eggs on top, season with salt, pepper, remaining garlic, and chili flakes.
-5. Cover (lid or plate) 3 min until whites set, yolks stay jammy, and cheese forms a crispy golden crust.
-6. Slide onto garlic-yogurt toast and eat hot.`;
+4. Scatter cheddar over spinach, crack 3 eggs on top, season with salt, pepper, remaining garlic, and chili flakes.
+5. Cover 3 min until whites set, yolks stay jammy, and cheese forms a crispy golden crust that crackles when you slide it out.
+6. Stack onto garlic-yogurt toast and eat hot.`;
 
 writeFileSync('output/entry.txt', recipe, { encoding: 'utf8', flag: 'w' });
 
